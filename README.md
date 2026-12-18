@@ -8,37 +8,17 @@ Hi, I'm Payal. I'm a Software Engineer at Astound Digital in Ahmedabad, and I'm 
 Find me on [LinkedIn](https://linkedin.com/in/payal-makwana-a2b73829a), [Medium](https://medium.com/@payal_18) and [LeetCode](https://leetcode.com/u/Payal-Makwana/), or write to [payalmumak@gmail.com](mailto:payalmumak@gmail.com).
 
 ## Projects
-
-### [LiveCode Mentor](https://github.com/Payal-mak/LiveCode-Mentor)
-
-A VS Code extension for beginners. It explains your code while you write it, points out common mistakes, and lets you step through Python to see what every variable holds. You can [install it from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=payal-mak.livecode-mentor).
-
-`TypeScript` `VS Code API` `Python` `FastAPI` `Llama 3.3 on Groq`
-
-### [PurposeSeal](https://github.com/Payal-mak/PurposeSeal)
-
-Say data is shared for a clinical trial, and later someone uses a copy of it for marketing. Normal access checks won't catch that. PurposeSeal ties every copy back to the reason it was shared, checks that reason each time the copy is used, and locks the copy if it doesn't match or the time is up. It has 165 backend tests.
-
-`Python` `FastAPI` `SQLAlchemy` `React` `React Flow` `pytest`
-
-### [Supermarket Management System](https://github.com/Payal-mak/Supermarket-System)
-
-Products, stock, suppliers, customers, Razorpay payments and sales reports for local stores, all in one place. It has a 13 table PostgreSQL database and is deployed on AWS with EC2 and RDS. Built with Tanvi Kakadiya.
-
-`React` `Node.js` `Express` `PostgreSQL` `AWS` `Nginx`
-
-### [Fruit Ripeness Detection](https://github.com/Payal-mak/Fruit-Ripeness-Detection)
-
-Upload a photo of a fruit and it tells you if it's unripe, ripe or rotten. I started with classic models on colour and texture features (LightGBM, 99.14%) and then fine tuned deep learning models (Swin-Tiny, 99.88%). Both scores are on the Kaggle test set. [Try the app](https://fruit-ripeness-detection-5shejsoa7lxw7x3ppqsbzu.streamlit.app/) or [watch the demo](https://www.youtube.com/watch?v=UKg3_HHe8Vw).
-
-`Python` `OpenCV` `LightGBM` `PyTorch` `Streamlit`
-
-### More projects
-
-- [Odoo Cafe POS](https://github.com/Payal-mak/Team-Payal---Odoo-Cafe-POS): billing, a live kitchen screen, table status and QR ordering for cafes. React, Node.js, MySQL and Socket.IO. Built with Kirti Shingala.
-- [Food Demand and Waste Forecasting](https://github.com/Payal-mak/Food-Demand-and-Waste-Forecasting): an experiment in predicting weekly food demand and waste together, on synthetic data. Python, scikit-learn and Next.js.
-- [Train Booking System](https://github.com/Payal-mak/Train-Booking-System): uses Dijkstra's algorithm to look for a connecting route when there's no direct train. TypeScript and React.
-- [Blood Bank Management System](https://github.com/Payal-mak/blood_bank_management_sys): a desktop app for donors, recipients and blood records. C# and Windows Forms.
+ 
+| Project | About | Tools and technologies |
+|:--|:--|:--|
+| **[LiveCode Mentor](https://github.com/Payal-mak/LiveCode-Mentor)** | A VS Code extension that explains your code while you write it, catches beginner mistakes and steps through Python line by line. [Install it](https://marketplace.visualstudio.com/items?itemName=payal-mak.livecode-mentor) | TypeScript, Python, FastAPI, Llama 3.3 |
+| **[PurposeSeal](https://github.com/Payal-mak/PurposeSeal)** | Stops shared data from being reused for the wrong reason, even after someone has copied it. Has 165 backend tests. | Python, FastAPI, SQLAlchemy, React |
+| **[Supermarket Management System](https://github.com/Payal-mak/Supermarket-System)** | Stock, suppliers, customers, payments and sales reports for local stores, deployed on AWS. Built with Tanvi Kakadiya. | React, Node.js, PostgreSQL, AWS |
+| **[Fruit Ripeness Detection](https://github.com/Payal-mak/Fruit-Ripeness-Detection)** | Tells you if a fruit is unripe, ripe or rotten from a photo. On the Kaggle test set, LightGBM scored 99.14% and Swin-Tiny 99.88%. [Try the app](https://fruit-ripeness-detection-5shejsoa7lxw7x3ppqsbzu.streamlit.app/) or [watch the demo](https://www.youtube.com/watch?v=UKg3_HHe8Vw) | Python, OpenCV, LightGBM, PyTorch, Streamlit |
+| **[Odoo Cafe POS](https://github.com/Payal-mak/Team-Payal---Odoo-Cafe-POS)** | Billing, a live kitchen screen, table status and QR ordering for cafes. Built with Kirti Shingala. | React, Node.js, MySQL, Socket.IO |
+| **[Food Demand and Waste Forecasting](https://github.com/Payal-mak/Food-Demand-and-Waste-Forecasting)** | An experiment in predicting weekly food demand and waste together, on synthetic data. | Python, scikit-learn, Next.js |
+| **[Train Booking System](https://github.com/Payal-mak/Train-Booking-System)** | Looks for a connecting route with Dijkstra's algorithm when there's no direct train. | TypeScript, React |
+| **[Blood Bank Management System](https://github.com/Payal-mak/blood_bank_management_sys)** | A desktop app for donors, recipients and blood records. | C#, .NET, Windows Forms |
 
 ## Writing
 
