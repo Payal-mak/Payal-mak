@@ -5,9 +5,7 @@
 
 Hi, I'm Payal. I'm a Software Engineer at Astound Digital in Ahmedabad, and I'm finishing my B.Tech in ICT at Marwadi University. I build full stack web apps, machine learning projects and tools for developers.
 
-Right now I'm learning Salesforce for work and AWS in my own time.
-
-Find me on [LinkedIn](https://linkedin.com/in/payal-makwana-a2b73829a), [Medium](https://medium.com/@payal_18) and [LeetCode](https://leetcode.com/u/Payal-Makwana/), or write to [iampayal018@gmail.com](mailto:iampayal018@gmail.com).
+Find me on [LinkedIn](https://linkedin.com/in/payal-makwana-a2b73829a), [Medium](https://medium.com/@payal_18) and [LeetCode](https://leetcode.com/u/Payal-Makwana/), or write to [payalmumak@gmail.com](mailto:payalmumak@gmail.com).
 
 ## Projects
 
@@ -49,7 +47,6 @@ Mostly beginner guides, published on [Medium](https://medium.com/@payal_18).
 - [Authentication vs. Authorization: Everything Beginners Need to Know](https://medium.com/@payal_18/authentication-vs-authorization-everything-beginners-need-to-know-aa304fc208fa)
 - [Git and GitHub Explained: A Complete Visual Guide for Absolute Beginners](https://medium.com/@payal_18/git-and-github-explained-a-complete-visual-guide-for-absolute-beginners-0f226f1570a1)
 - [Beyond the Buzzword: The Architectural Foundation of Neural Networks](https://medium.com/@payal_18/beyond-the-buzzword-the-architectural-foundation-of-neural-networks-e9fdabf3714d)
-- [The Day the Internet "Died": What Really Happened When ChatGPT Went Down](https://medium.com/@payal_18/the-day-the-internet-died-what-really-happened-when-chatgpt-went-down-ae13f7200a74)
 
 ## Along the way
 
@@ -57,7 +54,7 @@ Mostly beginner guides, published on [Medium](https://medium.com/@payal_18).
 - Contributed to two open source projects in GirlScript Summer of Code 2026.
 - Chaired IEEE Women in Engineering at MEFGI in 2025, and was a Section Chapter Representative for the IEEE Signal Processing Society, Gujarat Section.
 - Interned at [AI Guru](https://github.com/Payal-mak/AI-Guru-Projects) in 2025, where I trained my first YOLO models and built my first React apps.
-- Second rank at ChatGenAI, third at the Logic Leap Race, and second runner-up at the Tableau Analytics Showdown.
+- Second rank at ChatGenAI, third at the Logic Leap Race, and top 10 at MyOnsite National Ascend AI Hackathon.
 
 ## Tools
 
@@ -72,9 +69,9 @@ Mostly beginner guides, published on [Medium](https://medium.com/@payal_18).
 
 [![WakaTime coding stats](https://wakatime.com/badge/user/bf6de611-78f6-4a85-8095-c69807d620e6.svg)](https://wakatime.com/@bf6de611-78f6-4a85-8095-c69807d620e6)
 
-## Away from code
+# Away from code
 
-I play a lot of chess (I'm `silent_her`), I sketch and paint, and I binge suspense thrillers.
+In my leisure time, I play chess, sketch and paint, and I binge suspense thrillers.
 
 About the banner: the bars under each letter are its ASCII code in binary, read from top to bottom.
 
